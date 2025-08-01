@@ -1,0 +1,16 @@
+.gallery {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+.gallery img {
+  width: 23%;
+  border-radius: 10px;
+}
+.campus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
